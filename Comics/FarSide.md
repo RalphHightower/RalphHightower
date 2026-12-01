@@ -25,6 +25,26 @@ title: Comics/Far Side
 
 | [The Far Side / CBR](https://www.cbr.com/tag/the-far-side/) | Date |
 |---|---|
+| [10 Hilarious Far Side Comics About How Weird Childhood Is](https://www.cbr.com/best-far-side-comics-about-how-weird-childhood-is/) | Nov 30, 2026 |
+| [10 Unforgettable Far Side Comics That'll Keep You Up At Night](https://www.cbr.com/unforgettable-far-side-comics-nightmare-fuel/) | Nov 29, 2026 |
+| [10 Best Far Side Comics Gary Larson Phoned In, Ranked](https://www.cbr.com/best-far-side-comics-gary-larson-phoned-in-ranked/) | Nov 28, 2026 |
+| [10 Far Side Comics That Will Make Your Kids Laugh](https://www.cbr.com/best-far-side-comics-that-will-make-your-kids-laugh/) | Nov 27, 2026 |
+| [10 Hilarious Far Side Comics That Are Basically Memes](https://www.cbr.com/funniest-far-side-comics-that-are-basically-memes/) | Nov 26, 2026 |
+| [10 Funniest Far Side Comics About Driving and Cars](https://www.cbr.com/best-far-side-comics-about-driving-and-cars/) | Nov 25, 2026 |
+| [25 Funniest The Far Side Comics, Ranked](https://www.cbr.com/funniest-the-far-side-comics-ranked/) | Nov 24, 2026 |
+| [10 Hilarious Far Side Comics You've Never Seen Before](https://www.cbr.com/hilarious-far-side-comics-youve-never-seen-before/) | Nov 23, 2026 |
+| [Gary Larson's 10 Best Far Side Comics From 1983](https://www.cbr.com/gary-larson-best-far-side-comics-1983/) | Nov 22, 2026 |
+| [Gary Larson's 10 Best Comics Post-Far Side](https://www.cbr.com/gary-larson-best-comics-after-the-far-side/) | Nov 21, 2026 |
+| [10 Funniest Far Side Comics About Football](https://www.cbr.com/funniest-far-side-comics-about-football/) | Nov 20, 2026 |
+| [10 Funniest Far Side Comics About Winter Sports](https://www.cbr.com/funniest-far-side-comics-about-winter-sports/) | Nov 19, 2026 |
+| [10 Funniest Far Side Comics featuring Butterflies, Ranked](https://www.cbr.com/funniest-far-side-comics-featuring-butterflies-ranked/) | Nov 18, 2026 |
+| [10 Funniest Far Side Comics About Fishing, Ranked](https://www.cbr.com/funniest-far-side-comics-about-fishing-ranked/) | Nov 17, 2026 |
+| [10 Far Side Comics That Broke the Fourth Wall](https://www.cbr.com/the-far-side-comics-that-broke-the-fourth-wall/) | Nov 16, 2026 |
+| [The 10 Funniest Far Side Comics Where People Pulled a Prank](https://www.cbr.com/funniest-far-side-comics-where-people-pulled-a-prank/) | Nov 15, 2026 |
+| [Gary Larson's 10 Best Far Side Comics About Superman and Other Heroes, Ranked](https://www.cbr.com/best-far-side-comics-about-superman-and-other-heroes-ranked/) | Nov 14, 2026 |
+| [10 Far Side Comics That Are Perfect For Fans of Musicals](https://www.cbr.com/the-far-side-comics-perfect-for-fans-of-musicals/) | Nov 13, 2026 |
+| [The 10 Funniest Far Side Comics Featuring Frogs](https://www.cbr.com/funniest-far-side-comics-featuring-frogs/) | Nov 12, 2026 |
+| [10 Funniest Far Side Comics About Golf (Sort Of)](https://www.cbr.com/funniest-far-side-comics-about-golf/) | Nov 11, 2026,l |
 | [10 Far Side Comics That Are Perfect For Horror Fans](https://www.cbr.com/far-side-comics-perfect-for-horror-fans/) | Nov 10, 2026 |
 | [10 Far Side Comics That Are Perfect For Western Fans](https://www.cbr.com/far-side-comics-perfect-for-western-fans/) | Nov 9, 2026 |
 | [10 Funniest Far Side Comics Featuring Worms, Ranked](https://www.cbr.com/funniest-far-side-comics-featuring-worms-ranked/) | Nov 8, 2026 |
@@ -529,6 +549,18 @@ title: Comics/Far Side
 
 | [Gary Larson: The Far Side / ScreenRant](https://screenrant.com/tag/the-far-side/ ) | Published Date |
 |---|---|
+| [37 Years Later, The First Far Side Comic Strip Of The '90s Is Still 10/10 Perfect](https://screenrant.com/first-the-far-side-comic-90s/) | Nov 27, 2026 |
+| [10 Funniest Far Side Comics About Food](https://screenrant.com/far-side-food-gary-larson-genius-comedy/) | Nov 26, 2026 |
+| [15 Best Far Side Comics Set In School](https://screenrant.com/far-side-school-jokes-gary-larson-humor/) | Nov 23, 2026 |
+| [44 Years Later, One Far Side Caveman Comic Is Still Gary Larson's Greatest Masterpiece](https://screenrant.com/far-side-best-caveman-comic/) | Nov 22, 2026 |
+| [10 Best Far Side Strips That Turned 40 In 2026](https://screenrant.com/best-far-side-comics-40-years-2026/) | Nov 21, 2026 |
+| [38 Years Later, This Far Side Peanuts Crossover Is Still Its Greatest Ever](https://screenrant.com/far-side-peanuts-lucy-crossover/) | Nov 17, 2026 |
+| [10 Funniest Far Side Comics About Love And Relationships](https://screenrant.com/funniest-far-side-comics-love-relationships/) | Nov 14, 2026 |
+| [7 Far Side Comics That Expose The Funniest Truths About Human Nature](https://screenrant.com/best-far-side-comics-human-nature/) | Nov 10, 2026 |
+| [10 Funniest Far Side Comics About Cows That Only Get Better With Age](https://screenrant.com/far-side-greatest-cow-comics-aged-perfect/) | Nov 9, 2026 |
+| [10 Funniest Far Side Comics About Dinosaurs That Still Hold Up 40 Years Later](https://screenrant.com/best-far-side-comics-dinosaurs/) | Nov 8, 2026,
+| [10 Far Side Caveman Comics That Are 10/10 Perfect 40 Years Later](https://screenrant.com/far-side-caveman-comics-perfect-40-years-later/) | Nov 7, 2026 |
+| [10 Best Far Side Comics About Hell That Prove Gary Larson Had a Twisted Sense of Humor](https://screenrant.com/best-far-side-comics-about-hell/) | Nov 6, 2026 |
 | [10 Hilarious Far Side Comics About Camping](https://screenrant.com/far-side-comics-about-camping/) | Nov 5, 2026 |
 | [8 '80s Far Side Comics Only Hardcore Fans Will Recognize](https://screenrant.com/far-side-1980s-gary-larson-deep-cuts/) | Nov 3, 2026 |
 | [8 Far Side Comics That Prove Deer Were Its Secret Best Characters](https://screenrant.com/far-side-deer-gary-larson-favorites/) | Nov 2, 2026 |
