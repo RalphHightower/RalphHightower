@@ -23,7 +23,7 @@
     "@semantic-release/changelog": "^7.0.0",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/github": "github:semantic-release/github",
-    "@semantic-release/release-notes-generator": "^14.1.1",
+    "@semantic-release/release-notes-generator": "^15.0.1",
     "markdownlint": "^0.42.2",
     "RalphHightower": "github:RalphHightower/RalphHightower",
     "semantic-release": "^26.0.2"
