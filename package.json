@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@semantic-release/changelog": "^8.0.0",
-    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/github": "github:semantic-release/github",
     "@semantic-release/release-notes-generator": "^15.0.1",
     "markdownlint": "^0.42.2",
