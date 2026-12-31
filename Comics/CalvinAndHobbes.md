@@ -17,6 +17,19 @@ title: Comics/Calvin And Hobbes
 
 | [Calvin and Hobbes / CBR](https://www.cbr.com/tag/calvin-and-hobbes/ ) | CBR Published Date |
 |---|---|
+| [Calvin and Hobbes’ Best Christmas Comic Is Also Its Funniest Ever](https://www.cbr.com/calvin-and-hobbes-best-christmas-comic/) | Dec 25, 2026 |
+| [38 Years Later, Calvin And Hobbes' Best Comic About Guilt Cannot Be Forgotten](https://www.cbr.com/calvin-and-hobbes-comic-guilt-quote/) | Dec 17, 2026 |
+| [10 Best Life Lessons Calvin & Hobbes Taught Us](https://www.cbr.com/best-life-lessons-calvin-hobbes-comics/) | Dec 14, 2026 |
+| [Calvin and Hobbes' Best Quote About Inspiration Will Still Resonate With Creators Today](https://www.cbr.com/calvin-and-hobbes-quote-inspiration/) | Dec 12, 2026 |
+| [10 Creepiest Calvin and Hobbes Comic Strips, Ranked](https://www.cbr.com/creepiest-calvin-and-hobbes-comic-strips-ranked/) | Dec 8, 2026 |
+| [10 Funniest Calvin and Hobbes Bedtime Comics](https://www.cbr.com/funniest-calvin-hobbes-bedtime-comics/) | Dec 7, 2026 |
+| [The History of Calvin and Hobbes Author Bill Watterson, Explained](https://www.cbr.com/the-history-of-calvin-and-hobbes-author-explained/) | Dec 6, 2026 |
+| [10 Smartest Calvin and Hobbes Comic Strips, Ranked](https://www.cbr.com/smartest-calvin-and-hobbes-comic-strips-ranked/) | Dec 5, 2026 |
+| [10 Best Calvin and Hobbes Comics Featuring Moe, Ranked](https://www.cbr.com/best-calvin-and-hobbes-comics-featuring-moe-ranked/) | Dec 4, 2026 |
+| [25 Best Calvin And Hobbes Snowman Comic Strips](https://www.cbr.com/best-calvin-and-hobbes-snowman-comic-strips/) | Dec 3, 2026 |
+| [Calvin & Hobbes: 20 Best Philosophies from the Comic Strip](https://www.cbr.com/calvin-hobbes-best-philosophies-ranked/) | Dec 2, 2026 |
+| [The 10 Saddest Calvin and Hobbes Strips of All Time](https://www.cbr.com/saddest-calvin-and-hobbes-comic-strips-of-all-time/) | Dec 1, 2026 |
+| [15 Most Inspirational Calvin & Hobbes Comics, Ranked](https://www.cbr.com/most-inspirational-calvin-hobbes-comics-ranked/) | Nov 30, 2026 |
 | [40 Years Later, Calvin and Hobbes' Best Quote Is Still A Historic Masterpiece](https://www.cbr.com/calvin-hobbes-best-quote-historic-masterpiece/) | Nov 29, 2026 |
 | [15 Best Calvin and Hobbes Comics Set In A Winter Wonderland](https://www.cbr.com/best-calvin-and-hobbes-comics-set-in-a-winter-wonderland/) | Nov 28, 2026 |
 | [15 Best Calvin and Hobbes Comics About School, Ranked](https://www.cbr.com/best-calvin-and-hobbes-comics-about-school-ranked/) | Nov 26, 2026 |
@@ -185,6 +198,17 @@ title: Comics/Calvin And Hobbes
 
 | [Calvin and Hobbes / ScreenRant](https://screenrant.com/tag/calvin-and-hobbes/ ) | ScreenRant Published |
 |---|---|
+| [32 Years Later, One Calvin And Hobbes' Winter Comic Is Darker Than Ever](https://screenrant.com/calvin-hobbes-darkest-winter-comic/) | Dec 30, 2026 |
+| [31 Years Later, Calvin And Hobbes' Single Best Comic Strip Of The 1990s Is More Powerful Than Ever](https://screenrant.com/calvin-hobbes-best-comic-strip-1990s/) | Dec 29, 2026 |
+| [38 Years Later, Calvin And Hobbes Best Christmas Comic Is Still A Timeless Classic](https://screenrant.com/calvin-and-hobbes-best-christmas-comic/) | Dec 25, 2026 |
+| [Calvin And Hobbes' Greatest New Year's Eve Comic Is The Perfect Way To Start 2027](https://screenrant.com/calvin-and-hobbes-best-new-years-eve-comic/) | Dec 24, 2026 |
+| [31 Years Later, Calvin And Hobbes' Best Snowman Comic Still Has No Equal](https://screenrant.com/calvin-and-hobbes-best-comic-strip-snowman/) | Dec 22, 2026 |
+| [Calvin and Hobbes' Best Santa Claus Comic Still Has No Equal 31 Years Later](https://screenrant.com/calvin-and-hobbes-best-santa-claus-comic/) | Dec 20, 2026 |
+| [34 Years Later, One Calvin And Hobbes Line Remains The Greatest Quote In Comic Strip History](https://screenrant.com/calvin-and-hobbes-best-quote-all-time-comic-strip/) | Dec 18, 2026 |
+| [38 Years Later, Calvin And Hobbes' Best Comic About Guilt Has No Equal](https://screenrant.com/calvin-hobbes-best-comic-guilt/) | Dec 13, 2026 |
+| [11 Calvin And Hobbes Christmas Comics That Remain Undefeated](https://screenrant.com/best-calvin-and-hobbes-christmas-comics/) | Dec 10, 2026 |
+| [35 Years Later, Calvin And Hobbes Best Line Of The 1990s Is More Iconic Than Ever](https://screenrant.com/calvin-and-hobbes-best-quote-90s/) | Dec 6, 2026 |
+| [Calvin And Hobbes’ First And Last Comics End The Greatest Comic Strip Debate For Good](https://screenrant.com/calvin-hobbes-first-comic-last-comic-masterpiece/) | Nov 30, 2026 |
 | [37 Years Later, Calvin And Hobbes’ Best Snowman Comic Is Simply Undefeated](https://screenrant.com/calvin-hobbes-best-snowman-comic/) | Nov 29, 2026 |
 | [33 Years Later, Calvin And Hobbes’ Darkest Quote On Family Is Still Undefeated](https://screenrant.com/calvin-and-hobbes-darkest-quote-family/) | Nov 26, 2026 |
 | [Calvin and Hobbes' Entire Catalog Is Finally Digital For The First Time Ever](https://screenrant.com/calvin-and-hobbes-digital-release/) | Nov 24, 2026 |

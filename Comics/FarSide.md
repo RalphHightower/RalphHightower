@@ -25,6 +25,37 @@ title: Comics/Far Side
 
 | [The Far Side / CBR](https://www.cbr.com/tag/the-far-side/) | Date |
 |---|---|
+| [15 Funniest The Far Side Comics About the Workplace](https://www.cbr.com/best-the-far-side-comics-about-the-workplace/) | Dec 31, 2026 |
+| [The 20 Most Underrated The Far Side Comics of All Time](https://www.cbr.com/most-underrated-the-far-side-comics-of-all-time/) | Dec 30, 2026 |
+| [The Far Side's 20 Greatest Wordless Comics of All Time](https://www.cbr.com/the-far-sides-best-wordless-comics-of-all-time/) | Dec 29, 2026 |
+| [Did The Far Side Once Explain a Joke to Each Newspaper That Carried It?](https://www.cbr.com/the-far-side-once-explain-a-joke-to-each-newspaper-that-carried-it/) | Dec 28, 2026 |
+| [10 Best Far Side Comics That Are Officially 30 Years Old Now](https://www.cbr.com/best-far-side-comics-that-are-officially-30-years-old/) | Dec 27, 2026 |
+| [10 Far Side Comics That Took The Joke Too Far](https://www.cbr.com/the-far-side-comics-that-took-the-joke-too-far/) | Dec 26, 2026 |
+| [15 Best The Far Side Comic Strips About Santa Claus and Christmas, Ranked](https://www.cbr.com/best-far-side-comic-strips-santa-claus-christmas-ranked/) | Dec 25, 2026 |
+| [10 Far Side Comics About Getting Older That Hit Way Too Close To Home](https://www.cbr.com/funniest-the-far-side-comics-about-getting-old/) | Dec 24, 2026 |
+| [Family Guy Was Influenced by Gary Larson's Far Side, and it Honored It](https://www.cbr.com/seth-macfarlane-family-guy-far-side-influence-explained/) | Dec 23, 2026 |
+| [10 Funniest Dad Jokes in The Far Side Comics](https://www.cbr.com/funniest-dad-jokes-in-the-far-side-comics/) | Dec 22, 2026 |
+| [The Funniest The Far Side Comics About Animals](https://www.cbr.com/funniest-the-far-side-comics-about-animals/) | Dec 21, 2026 |
+| [The History of The Far Side, Explained](https://www.cbr.com/the-history-of-the-far-side-explained/) | Dec 20, 2026 |
+| [Did Gary Larson Really Offend Jane Goodall With a Far Side Comic About Her?](https://www.cbr.com/the-far-side-gary-larson-jane-goodall-feud-explained/) | Dec 19, 2026 |
+| [10 The Far Side Comics That Are Just As Confusing As Cow Tools](https://www.cbr.com/the-far-side-comics-that-are-just-as-confusing-as-cow-tools/) | Dec 18, 2026 |
+| [10 Hilarious Far Side Comics About Soldiers](https://www.cbr.com/hilarious-far-side-comics-about-soldiers/) | Dec 17, 2026 |
+| [10 Best Running Gags in The Far Side Comic Strips](https://www.cbr.com/best-running-gags-in-the-far-side-comics/) | Dec 16, 2026 |
+| [10 Best The Far Side Comics Featuring Cows, Ranked](https://www.cbr.com/best-the-far-side-comics-featuring-cows-ranked/) | Dec 15, 2026 |
+| [The Best Far Side Comics With Pop Culture References](https://www.cbr.com/the-far-side-comic-best-pop-culture-references/) | Dec 14, 2026 |
+| [10 Disturbing Far Side Comics We Can't Stop Thinking About](https://www.cbr.com/most-disturbing-far-side-comics/) | Dec 13, 2026 |
+| [The Best Far Side Comics With Ghosts and Monsters](https://www.cbr.com/best-far-side-comics-with-ghosts-and-monsters/) | Dec 12, 2026 |
+| [10 Best Far Side Comics If You're a Dog Lover](https://www.cbr.com/best-far-side-comics-for-dog-lovers/) | Dec 11, 2026 |
+| [The Best Far Side Comics About Dating and Romance, Ranked](https://www.cbr.com/best-far-side-comics-about-dating-and-romance-ranked/) | Dec 10, 2026 |
+| [The Most Hilarious Far Side Comics from 1981, Ranked](https://www.cbr.com/funniest-far-side-comics-from-1981-ranked/) | Dec 9, 2026 |
+| [10 Best Far Side About The Beauty (& Humor) |  of Nature](https://www.cbr.com/best-far-side-about-the-beauty-and-humor-of-nature/) | Dec 8, 2026 |
+| [10 Far Side Comics With References Kids Won't Get](https://www.cbr.com/far-side-comics-with-references-kids-wont-understand/) | Dec 7, 2026 |
+| [10 Thought-Provoking Far Side Comics That'll Make You Rethink Human Civilization](https://www.cbr.com/best-thought-provoking-far-side-comics/) | Dec 6, 2026 |
+| [The Best Far Side Comics About Fairy Tales and Nursery Rhymes](https://www.cbr.com/best-far-side-comics-about-fairy-tales-nursery-rhymes/) | Dec 5, 2026 |
+| [10 Dark Far Side Comics That Make War Funny](https://www.cbr.com/dark-far-side-comics-that-make-war-funny/) | Dec 4, 2026 |
+| [10 Funniest Far Side Comics About Mummies & Egypt](https://www.cbr.com/best-far-side-comics-about-mummies-egypt/) | Dec 3, 2026 |
+| [10 Best Far Side Comics That Will Make You Feel Old, Ranked](https://www.cbr.com/best-far-side-comics-that-will-make-you-feel-old/) | Dec 2, 2026 |
+| [10 Hilarious Far Side Comics About Saying Goodbye](https://www.cbr.com/best-far-side-comics-about-saying-goodbye/) | Dec 1, 2026 |
 | [10 Hilarious Far Side Comics About How Weird Childhood Is](https://www.cbr.com/best-far-side-comics-about-how-weird-childhood-is/) | Nov 30, 2026 |
 | [10 Unforgettable Far Side Comics That'll Keep You Up At Night](https://www.cbr.com/unforgettable-far-side-comics-nightmare-fuel/) | Nov 29, 2026 |
 | [10 Best Far Side Comics Gary Larson Phoned In, Ranked](https://www.cbr.com/best-far-side-comics-gary-larson-phoned-in-ranked/) | Nov 28, 2026 |
@@ -549,6 +580,32 @@ title: Comics/Far Side
 
 | [Gary Larson: The Far Side / ScreenRant](https://screenrant.com/tag/the-far-side/ ) | Published Date |
 |---|---|
+| [Gary Larson's Best Recurring Far Side Gag Still Has No Equal In Comics](https://screenrant.com/gary-larsons-best-recurring-far-side-gag/) | Dec 26, 2026 |
+| [All 10 Far Side Christmas Day Comics, From Start To Finish](https://screenrant.com/far-side-december-25-comics/) | Dec 25, 2026 |
+| [10 Greatest Far Side Comics Set During Christmas Time](https://screenrant.com/best-far-side-christmas-comics/) | Dec 25, 2026 |
+| [All 12 Far Side Christmas Eve Comics, From First To Last](https://screenrant.com/far-side-december-24-comics-retrospective/) | Dec 24, 2026 |
+| [46 Years Later, One Far Side Santa Claus Comic Is Still A Perfect 10](https://screenrant.com/the-far-side-best-santa-comic/) | Dec 23, 2026 |
+| [10 Classic Far Side Comics Set On The Farm](https://screenrant.com/far-side-comics-barn-setting/) | Dec 21, 2026 |
+| [10 Best Far Side Comics Set In The Operating Room](https://screenrant.com/far-side-best-operating-room-jokes/) | Dec 19, 2026 |
+| [8 Best Far Side Comics Set In The Basement](https://screenrant.com/far-side-best-basement-comics/) | Dec 18, 2026 |
+| [25 Funniest The Far Side Comics That Have Aged Like Fine Wine](https://screenrant.com/funniest-far-side-comics-gary-larson/) | Dec 16, 2026 |
+| [44 Years Later, Far Side's Very First Dinosaur Comic Is A Timeless Classic](https://screenrant.com/the-far-side-first-dinosaur-comic/) | Dec 16, 2026 |
+| [7 Best Far Side Comics Set At The Circus](https://screenrant.com/far-side-gary-larson-circus-comics/) | Dec 14, 2026 |
+| [10 Far Side Santa Claus Comics That Are S-Tier Masterpieces](https://screenrant.com/best-the-far-side-comics-santa-claus/) | Dec 13, 2026 |
+| [8 Best Far Side Comics Set In Antarctica](https://screenrant.com/far-side-antarctica-setting-penguin-characters/) | Dec 12, 2026 |
+| [One Far Side Cow Comic Is Still Without Equal 44 Years Later](https://screenrant.com/far-side-best-cow-comic-explained/) | Dec 11, 2026 |
+| [7 Far Side Time Travel Jokes, Ranked](https://screenrant.com/far-side-every-time-travel-comic-ranked/) | Dec 10, 2026 |
+| [This Controversial Far Side Comic Turns 40 Today](https://screenrant.com/far-side-bobbing-for-poodles-40th-anniversary/) | Dec 9, 2026 |
+| [11 Hilarious Far Side Comics That Roast Nerds](https://screenrant.com/far-side-nerd-jokes-gary-larson-roasts/) | Dec 7, 2026 |
+| [8 Funniest Far Side Ape Comics That Are Aging Like Fine Wine](https://screenrant.com/far-side-funniest-ape-comics-ever/) | Dec 6, 2026 |
+| [44 Years Later, One Far Side Dinosaur Comic Is Still Gary Larson's Most Brilliant](https://screenrant.com/far-side-best-dinosaur-comic/) | Dec 6, 2026 |
+| [40 Years Later, The Far Side’s Best Technology Gag Is More Relevant Than Ever](https://screenrant.com/far-side-best-technology-gag/) | Dec 5, 2026 |
+| [15 Best Far Side TV References](https://screenrant.com/best-far-side-tv-jokes-gary-larson-humor/) | Dec 4, 2026 |
+| [10 Best Far Side Movie References](https://screenrant.com/far-side-best-movie-references-gary-larson-humor/) | Dec 1, 2026 |
+| [10 Best Far Side Comics Set At Work](https://screenrant.com/far-side-funniest-work-jokes-gary-larson/) | Nov 30, 2026 |
+| [8 Best Far Side Fairytale Comics That Have Aged Like Fine Wine](https://screenrant.com/best-far-side-fairytale-comics/) | Nov 29, 2026 |
+| [10 Best TV Shows To Watch If You Love The Far Side](https://screenrant.com/tv-shows-for-far-side-fans/) | Nov 28, 2026 |
+| [10 Hilarious Far Side Comics Perfect For Black Friday](https://screenrant.com/funniest-far-side-comics-black-friday/) | Nov 27, 2026 |
 | [37 Years Later, The First Far Side Comic Strip Of The '90s Is Still 10/10 Perfect](https://screenrant.com/first-the-far-side-comic-90s/) | Nov 27, 2026 |
 | [10 Funniest Far Side Comics About Food](https://screenrant.com/far-side-food-gary-larson-genius-comedy/) | Nov 26, 2026 |
 | [15 Best Far Side Comics Set In School](https://screenrant.com/far-side-school-jokes-gary-larson-humor/) | Nov 23, 2026 |
