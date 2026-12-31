@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Outdoor Battery Powered Tools"
+title: "Home/Outdoor Battery Powered Tools"
 toc: true
 ---
 
